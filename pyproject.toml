@@ -1,0 +1,16 @@
+[project]
+name = "telemetry-ad"
+version = "0.1.0"
+description = "Spacecraft telemetry anomaly detection on the NASA SMAP/MSL dataset"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+telemetry-ad = "telemetry_ad.cli:main"
+
+[tool.setuptools]
+packages = ["telemetry_ad"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

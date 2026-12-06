@@ -1,0 +1,11 @@
+# Exact versions used for the runs in RESULTS.md (Python 3.12.4, Windows 11).
+# torch was installed from the PyTorch CUDA 13.0 index:
+#   pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu130
+# A CPU-only build also works (--index-url https://download.pytorch.org/whl/cpu),
+# but the full 81-channel LSTM run is then far slower (see RESULTS.md).
+--extra-index-url https://download.pytorch.org/whl/cu130
+torch==2.14.1+cu130
+numpy==2.5.5
+pandas==3.1.2
+matplotlib==3.11.2
+pytest==9.2.0
